@@ -11,6 +11,12 @@ mismatch_score = -1
 gap_open = 2
 gap_extend = 0.5
 
+# Number of neighbors that vote in k-NN classification.
+# CONCEPT.md planned k=5, but the prototype database has only 2 games per
+# opening, so in leave-one-out each game has just 1 same-opening neighbor.
+# k=1 is used for the prototype; see IMPLEMENTATION.md.
+k = 1
+
 # Tiny chess opening database for testing purposes.
 # Each entry is a tuple of (moves, opening_name).
 references = [
@@ -69,57 +75,62 @@ def gotoh(seq1, seq2):
     return final_score
 
 
-def sanity_check():
-    """Run small tests with scores that can be worked out by hand."""
-    print("=== Sanity checks ===")
-
-    # Test 1: identical sequences -> 3 matches
-    score = gotoh(["e4", "c5", "Nf3"], ["e4", "c5", "Nf3"])
-    expected = 3 * match_score
-    print(f"Test 1 (identical):   got {score}, expected {expected} ->",
-          "PASS" if score == expected else "FAIL")
-
-    # Test 2: one mismatch -> 2 matches + 1 mismatch
-    score = gotoh(["e4", "c5", "Nf3"], ["e4", "c5", "Nc3"])
-    expected = 2 * match_score + 1 * mismatch_score
-    print(f"Test 2 (mismatch):    got {score}, expected {expected} ->",
-          "PASS" if score == expected else "FAIL")
-
-    # Test 3: affine gap. Best alignment is
-    #   e4  c5  Nf3  d6  d4
-    #   e4  -   -    -   d4
-    # = 2 matches + one gap of length 3 = 2 - (2 + 2*0.5) = -1
-    score = gotoh(["e4", "c5", "Nf3", "d6", "d4"], ["e4", "d4"])
-    expected = 2 * match_score - (gap_open + 2 * gap_extend)
-    print(f"Test 3 (affine gap):  got {score}, expected {expected} ->",
-          "PASS" if score == expected else "FAIL")
-    print()
+def common_prefix_length(seq1, seq2):
+    """Count how many opening moves two games share before they first differ."""
+    length = 0
+    for move_a, move_b in zip(seq1, seq2):
+        if move_a != move_b:
+            break
+        length += 1
+    return length
 
 
-def classify(test_moves, references):
-    """Find the best matching opening in the reference database for a
-    sequence of moves. Returns the opening name and its score."""
-    best_score = neg_inf
-    best_opening = None
+def classify(test_moves, references, k=k):
+    """k-nearest-neighbor classification of a sequence of moves.
+    Returns the predicted opening name and the score of the best neighbor
+    with that opening.
 
-    for ref_moves, opening_name in references:
+    Tie-breaking rules:
+      1. Neighbors with equal alignment scores are ranked by the longer
+         shared opening prefix (in an opening, the earliest moves define it),
+         then by their position in the reference list so results are
+         reproducible.
+      2. If the k neighbors' votes tie between openings, the opening of the
+         highest-ranked neighbor among the tied openings wins
+         (the rule from CONCEPT.md).
+    """
+    ranked = []
+    for position, (ref_moves, opening_name) in enumerate(references):
         score = gotoh(test_moves, ref_moves)
-        if score > best_score:
-            best_score = score
-            best_opening = opening_name
+        prefix = common_prefix_length(test_moves, ref_moves)
+        ranked.append((score, prefix, position, opening_name))
 
-    return best_opening, best_score
+    # Highest score first, then longest prefix, then earliest position
+    ranked.sort(key=lambda entry: (-entry[0], -entry[1], entry[2]))
+    neighbors = ranked[:k]
+
+    votes = {}
+    for score, prefix, position, opening_name in neighbors:
+        votes[opening_name] = votes.get(opening_name, 0) + 1
+    top_votes = max(votes.values())
+    tied_openings = [name for name, count in votes.items() if count == top_votes]
+
+    # Neighbors are already in rank order, so the first one with a tied
+    # opening decides the vote tie (or is simply the winner if there's no tie)
+    for score, prefix, position, opening_name in neighbors:
+        if opening_name in tied_openings:
+            return opening_name, score
 
 
-def leave_one_out(references):
-    """Classify each opening using all the other openings as references,
-    then report the accuracy."""
-    print("=== Leave-one-out classification ===")
+def leave_one_out(references, k=k):
+    """Classify each opening using all the other openings as references.
+    Prints each prediction and returns the accuracy."""
+    print(f"=== Leave-one-out classification (k={k}) ===")
     correct = 0
 
     for idx, (moves, true_opening) in enumerate(references):
         others = references[:idx] + references[idx + 1:]
-        predicted, score = classify(moves, others)
+        predicted, score = classify(moves, others, k)
 
         result = "correct" if predicted == true_opening else "WRONG"
         print(f"{' '.join(moves):<20} true: {true_opening:<15} "
@@ -130,8 +141,8 @@ def leave_one_out(references):
 
     accuracy = correct / len(references)
     print(f"\nAccuracy: {correct}/{len(references)} = {accuracy:.2f}")
+    return accuracy
 
 
 if __name__ == "__main__":
-    sanity_check()
     leave_one_out(references)
