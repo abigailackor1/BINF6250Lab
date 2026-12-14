@@ -1,0 +1,2399 @@
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#1"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A12"]
+[Opening "Réti Opening: Anglo-Slav Variation, New York System"]
+
+1. Nf3 Nf6 2. c4 c6 3. b3 d5 4. Bb2 Bf5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#2"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A00"]
+[Opening "Van Geet Opening: Jendrossek Gambit"]
+
+1. Nc3 d5 2. f4 d4 3. Ne4 f5 4. Nf2 Nf6 5. Nf3 c5 6. b4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#3"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A36"]
+[Opening "English Opening: Symmetrical Variation, Botvinnik System"]
+
+1. c4 c5 2. e4 Nc6 3. Nc3 g6 4. g3 Bg7 5. Bg2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A29"]
+[Opening "English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6, Be7"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 Nc6 4. Bg2 d6 5. d3 Be7 6. Nf3 O-O *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#5"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A28"]
+[Opening "English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 e4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#6"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A13"]
+[Opening "English Opening: Agincourt Defense, Tarrasch Defense"]
+
+1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 c5 5. b3 Nc6 6. O-O Be7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#7"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A12"]
+[Opening "Réti Opening: Anglo-Slav Variation, Capablanca Variation"]
+
+1. c4 Nf6 2. Nf3 c6 3. b3 d5 4. Bb2 Bg4 5. d3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#8"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A93"]
+[Opening "Dutch Defense: Stonewall Variation, Botvinnik Variation"]
+
+1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. b3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#9"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A11"]
+[Opening "Réti Opening: Anglo-Slav Variation, with g3"]
+
+1. c4 c6 2. Nf3 d5 3. g3 Nf6 4. b3 g6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#10"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A59"]
+[Opening "Benko Gambit"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 g6 6. Nc3 Bxa6 7. e4 Bxf1 8. Kxf1 d6 9. g3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#11"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A04"]
+[Opening "Colle System: Rhamphorhynchus Variation"]
+
+1. Nf3 c5 2. e3 g6 3. d4 Bg7 4. dxc5 Qa5+ *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#12"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A03"]
+[Opening "Bird Opening: Thomas Gambit"]
+
+1. f4 d5 2. b3 Nf6 3. Bb2 d4 4. Nf3 c5 5. e3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#13"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A11"]
+[Opening "Réti Opening: Anglo-Slav Variation, with g3"]
+
+1. c4 c6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Bf5 5. O-O e6 6. d3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#14"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A26"]
+[Opening "English Opening: King's English Variation, Botvinnik System"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6 6. e4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#15"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A29"]
+[Opening "English Opening: King's English Variation, Four Knights Variation, Fianchetto Line"]
+
+1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nf3 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#16"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A79"]
+[Opening "Benoni Defense: Classical Variation, Czerniak Defense"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. Nf3 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. f3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#17"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A02"]
+[Opening "Bird Opening: From's Gambit, Lasker Variation"]
+
+1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#18"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A97"]
+[Opening "Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Winter Variation"]
+
+1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. Re1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#19"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A25"]
+[Opening "English Opening: Closed, Taimanov Variation"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Rb1 Nh6 5. Bg2 Bg7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#20"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A58"]
+[Opening "Benko Gambit: Fianchetto Variation"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 Bxa6 6. Nc3 d6 7. Nf3 g6 8. g3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#21"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A26"]
+[Opening "English Opening: King's English Variation, Closed System, Full Symmetry"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#22"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A65"]
+[Opening "Benoni Defense: King's Pawn Line"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f3 Bg7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#23"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A36"]
+[Opening "English Opening: Symmetrical Variation, Ultra-Symmetrical Variation"]
+
+1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#24"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A00"]
+[Opening "Formation: Shy Attack"]
+
+1. a3 e5 2. g3 d5 3. Bg2 Nf6 4. d3 Nc6 5. Nd2 Bd6 6. e3 O-O 7. h3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#25"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A14"]
+[Opening "English Opening: Agincourt Defense, Neo-Catalan Declined"]
+
+1. Nf3 d5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. b3 c5 7. e3 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#26"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A42"]
+[Opening "Modern Defense: Kotov Variation"]
+
+1. d4 g6 2. c4 Bg7 3. Nc3 d6 4. e4 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#27"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A14"]
+[Opening "English Opening: Agincourt Defense, Neo-Catalan Declined"]
+
+1. Nf3 d5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. b3 c5 7. e3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#28"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A25"]
+[Opening "English Opening: King's English Variation, Taimanov Variation"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#29"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A41"]
+[Opening "Zukertort Opening: Wade Defense, Chigorin Plan"]
+
+1. d4 d6 2. Nf3 Bg4 3. c4 Nd7 4. Qb3 Rb8 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#30"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A48"]
+[Opening "Queen's Pawn Game: Barry Attack, Grünfeld Variation"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#31"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A12"]
+[Opening "Réti Opening: Anglo-Slav Variation, Bled Variation"]
+
+1. Nf3 d5 2. b3 Nf6 3. Bb2 g6 4. c4 c6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#32"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A46"]
+[Opening "Torre Attack: Classical Defense, Petrosian Gambit"]
+
+1. d4 Nf6 2. Nf3 e6 3. Bg5 c5 4. e3 b6 5. d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#33"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A42"]
+[Opening "Pterodactyl Defense"]
+
+1. Nf3 c5 2. c4 g6 3. d4 Bg7 4. e4 Qa5+ 5. Nc3 d6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#34"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A33"]
+[Opening "English Opening: Symmetrical Variation, Anti-Benoni Variation, Spielmann Defense"]
+
+1. c4 e6 2. Nf3 Nf6 3. Nc3 c5 4. d4 cxd4 5. Nxd4 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#35"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A05"]
+[Opening "Zukertort Opening: Double Fianchetto Attack"]
+
+1. Nf3 Nf6 2. g3 g6 3. b3 Bg7 4. Bb2 O-O 5. Bg2 d6 6. O-O *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#36"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A65"]
+[Opening "Benoni Defense: King's Pawn Line, with Nge2"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f3 Bg7 8. Nge2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#37"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A91"]
+[Opening "Dutch Defense: Classical Variation, Blackburne Attack"]
+
+1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nh3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#38"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A12"]
+[Opening "Réti Opening: Anglo-Slav Variation, Torre System"]
+
+1. c4 Nf6 2. g3 c6 3. Nf3 d5 4. b3 Bg4 5. Bb2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#39"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A48"]
+[Opening "Queen's Pawn Game: Barry Attack"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/a.tsv#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "A10"]
+[Opening "English Opening: King's English Variation, Botvinnik System, Prickly Pawn Pass System"]
+
+1. c4 g6 2. Nc3 Bg7 3. g3 Nf6 4. Bg2 O-O 5. e4 d6 6. Nge2 e5 7. O-O c6 8. d3 a6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#1"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B44"]
+[Opening "Sicilian Defense: Taimanov Variation, Gary Gambit"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nb5 d6 6. c4 Nf6 7. N1c3 a6 8. Na3 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#2"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B18"]
+[Opening "Caro-Kann Defense: Classical Variation"]
+
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#3"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B91"]
+[Opening "Sicilian Defense: Najdorf Variation, Zagreb Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. g3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B59"]
+[Opening "Sicilian Defense: Boleslavsky Variation"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Be2 e5 7. Nb3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#5"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B57"]
+[Opening "Sicilian Defense: Magnus Smith Trap"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bc4 g6 7. Nxc6 bxc6 8. e5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#6"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B98"]
+[Opening "Sicilian Defense: Najdorf Variation, Goteborg Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 h6 9. Bh4 g5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#7"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Taimanov Formation"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Bc4 a6 6. Nf3 Ne7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#8"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B49"]
+[Opening "Sicilian Defense: Taimanov Variation, Bastrikov Variation"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be3 a6 7. Be2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#9"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B08"]
+[Opening "Pirc Defense: Classical Variation, Quiet System, Parma Defense"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O Bg4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#10"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B74"]
+[Opening "Sicilian Defense: Dragon Variation, Classical Variation, Normal Line"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Nb3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#11"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B02"]
+[Opening "Alekhine Defense: Hunt Variation, Matsukevich Gambit"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Nc3 Nxc3 6. dxc3 d6 7. Bg5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#12"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B01"]
+[Opening "Scandinavian Defense: Portuguese Gambit, Banker Variation"]
+
+1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. f3 Bf5 5. c4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#13"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B65"]
+[Opening "Sicilian Defense: Richter-Rauzer Variation, Rauzer Attack"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bg5 e6 7. Qd2 Be7 8. O-O-O O-O 9. f4 Nxd4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#14"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B12"]
+[Opening "Caro-Kann Defense: Maróczy Variation, Maróczy Gambit"]
+
+1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 5. Nf3 exd4 6. Bc4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#15"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B84"]
+[Opening "Sicilian Defense: Najdorf Variation, Scheveningen Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e6 7. O-O Nbd7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#16"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B17"]
+[Opening "Caro-Kann Defense: Karpov Variation, Smyslov Variation, Main Line"]
+
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Bc4 Ngf6 6. Ng5 e6 7. Qe2 Nb6 8. Bb3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#17"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B03"]
+[Opening "Alekhine Defense: Exchange Variation, Karpov Variation"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6 6. Nc3 g6 7. h3 Bg7 8. Nf3 O-O 9. Be2 Nc6 10. O-O Bf5 11. Bf4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#18"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B97"]
+[Opening "Sicilian Defense: Najdorf Variation, Poisoned Pawn Accepted"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Qb6 8. Qd2 Qxb2 9. Rb1 Qa3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#19"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B13"]
+[Opening "Caro-Kann Defense: Exchange Variation, Rubinstein Variation"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#20"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B99"]
+[Opening "Sicilian Defense: Najdorf Variation, Main Line"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#21"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B03"]
+[Opening "Alekhine Defense: Modern Variation, Alekhine Gambit"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. Nf3 Bg4 6. Be2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#22"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B22"]
+[Opening "Sicilian Defense: Alapin Variation, Stoltz Attack, Ivanchuk Line"]
+
+1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Nf3 Nc6 5. Bc4 Nb6 6. Bb3 c4 7. Bc2 Qc7 8. Qe2 g5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#23"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B17"]
+[Opening "Caro-Kann Defense: Karpov Variation"]
+
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#24"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B32"]
+[Opening "Sicilian Defense: Godiva Variation"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Qb6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#25"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B61"]
+[Opening "Sicilian Defense: Richter-Rauzer Variation, Modern Variation"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bg5 Bd7 7. Qd2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#26"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B92"]
+[Opening "Sicilian Defense: Najdorf Variation, Opocensky Variation, Modern Line"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O Be6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#27"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B22"]
+[Opening "Sicilian Defense: Alapin Variation, Barmen Defense"]
+
+1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 g6 5. Nf3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#28"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B06"]
+[Opening "Pterodactyl Defense: Sicilian, Quetzalcoatlus"]
+
+1. e4 g6 2. d4 Bg7 3. Nc3 c5 4. Nf3 Qa5 5. Be2 d6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#29"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B22"]
+[Opening "Sicilian Defense: Alapin Variation, Barmen Defense, Endgame Variation"]
+
+1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 cxd4 5. cxd4 Nc6 6. Nf3 Bg4 7. Nc3 Bxf3 8. gxf3 Qxd4 9. Qxd4 Nxd4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#30"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Scheveningen Formation"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#31"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B10"]
+[Opening "Caro-Kann Defense: Accelerated Panov Attack, Modern Variation"]
+
+1. e4 c6 2. c4 d5 3. exd5 cxd5 4. cxd5 Nf6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#32"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B70"]
+[Opening "Sicilian Defense: Dragon Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#33"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B15"]
+[Opening "Caro-Kann Defense: Alien Gambit"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6 6. Nxf7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#34"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B74"]
+[Opening "Sicilian Defense: Dragon Variation, Classical Variation, Maróczy Line"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Nb3 Be6 10. f4 Na5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#35"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B72"]
+[Opening "Sicilian Defense: Dragon Variation, Classical Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#36"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B63"]
+[Opening "Sicilian Defense: Richter-Rauzer Variation, Classical Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bg5 e6 7. Qd2 Be7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#37"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B02"]
+[Opening "Alekhine Defense: Hunt Variation, Mikenas Gambit"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Bc4 e6 6. Nc3 d6 7. Nxd5 exd5 8. Bxd5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#38"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B56"]
+[Opening "Sicilian Defense: Kupreichik Variation"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Bd7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#39"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B07"]
+[Opening "Lion Defense: Anti-Philidor, Lion's Cave"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 Nbd7 4. f4 e5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/b.tsv#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "B42"]
+[Opening "Sicilian Defense: Kan Variation, Modern Variation"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#1"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C77"]
+[Opening "Ruy Lopez: Morphy Defense, Jaffe Gambit"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. c3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#2"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Double Muzio Gambit, Young Gambit"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. O-O gxf3 6. Qxf3 Qf6 7. Bxf7+ Kxf7 8. d4 Qxd4+ 9. Be3 Qf6 10. Nc3 fxe3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#3"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C25"]
+[Opening "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Fraser-Minckwitz Defense"]
+
+1. e4 e5 2. Nc3 Nc6 3. f4 exf4 4. d4 Qh4+ 5. Ke2 b6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C49"]
+[Opening "Four Knights Game: Spanish Variation, Janowski Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. O-O O-O 6. d3 Bxc3 7. bxc3 d6 8. Re1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#5"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C44"]
+[Opening "Ponziani Opening: Jaenisch Counterattack"]
+
+1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d3 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#6"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C38"]
+[Opening "King's Gambit Accepted: Hanstein Gambit"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 Bg7 5. O-O *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#7"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C60"]
+[Opening "Ruy Lopez: Alapin Defense, Alapin Gambit"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bb4 4. c3 Ba5 5. Bxc6 dxc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#8"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C67"]
+[Opening "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#9"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Giuoco Pianissimo"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 d6 6. c3 h6 7. Nbd2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#10"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C33"]
+[Opening "King's Gambit Accepted: Bishop's Gambit, Classical Defense, Cozio Attack"]
+
+1. e4 e5 2. f4 exf4 3. Bc4 Qh4+ 4. Kf1 g5 5. Qf3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#11"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C67"]
+[Opening "Ruy Lopez: Berlin Defense, Winawer Attack"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Be7 6. Qe2 Nd6 7. Bxc6 bxc6 8. dxe5 Nb7 9. Nd4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#12"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C41"]
+[Opening "Philidor Defense: Hanham Variation, Steiner Variation"]
+
+1. e4 e5 2. Nf3 d6 3. d4 Nd7 4. Bc4 c6 5. O-O Be7 6. dxe5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#13"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C82"]
+[Opening "Ruy Lopez: Open, Berlin Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. c3 Nc5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#14"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C83"]
+[Opening "Ruy Lopez: Open, Classical Defense"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. Nbd2 Nc5 10. c3 Be7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#15"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C12"]
+[Opening "French Defense: McCutcheon Variation, Duras Variation"]
+
+1. e4 e6 2. Nc3 d5 3. d4 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. bxc3 Ne4 8. Qg4 Kf8 9. Bc1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#16"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C33"]
+[Opening "King's Gambit Accepted: Lopez-Gianutio Countergambit, Hein Variation"]
+
+1. e4 e5 2. f4 exf4 3. Bc4 f5 4. Qe2 Qh4+ 5. Kd1 fxe4 6. Nc3 Kd8 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#17"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C93"]
+[Opening "Ruy Lopez: Closed, Smyslov Defense"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 h6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#18"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C08"]
+[Opening "French Defense: Tarrasch Variation, Open System, Advance Line"]
+
+1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 exd5 5. Ngf3 c4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#19"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C89"]
+[Opening "Ruy Lopez: Marshall Attack, Modern Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d5 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5 c6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#20"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C40"]
+[Opening "Latvian Gambit: Mayet Attack, Polerio-Svedenborg Variation"]
+
+1. e4 e5 2. Nf3 f5 3. Bc4 fxe4 4. Nxe5 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#21"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C44"]
+[Opening "Scotch Game: Scotch Gambit, London Defense"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bb4+ *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#22"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Sörensen Gambit"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. d4 g4 5. Ne5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#23"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C13"]
+[Opening "French Defense: Alekhine-Chatard Attack, Maróczy Variation"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Be7 5. e5 Nfd7 6. h4 a6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#24"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C33"]
+[Opening "King's Gambit Accepted: Bishop's Gambit, Anderssen Variation"]
+
+1. e4 e5 2. f4 exf4 3. Bc4 d5 4. Bxd5 c6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#25"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Greco Gambit, Dubov Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. b4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#26"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C73"]
+[Opening "Ruy Lopez: Morphy Defense, Modern Steinitz Defense"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. Bxc6+ bxc6 6. d4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#27"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C40"]
+[Opening "Latvian Gambit: Mayet Attack, Poisoned Pawn Variation"]
+
+1. e4 e5 2. Nf3 f5 3. Bc4 fxe4 4. Nxe5 Qg5 5. d4 Qxg2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#28"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C33"]
+[Opening "King's Gambit Accepted: Bishop's Gambit, Bledow Countergambit"]
+
+1. e4 e5 2. f4 exf4 3. Bc4 d5 4. Bxd5 Nf6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#29"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C64"]
+[Opening "Ruy Lopez: Classical Defense, Zaitsev Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. O-O Nd4 5. b4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#30"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C51"]
+[Opening "Italian Game: Evans Gambit, Göring Attack"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 exd4 7. O-O d6 8. cxd4 Bb6 9. Nc3 Na5 10. Bg5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#31"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C44"]
+[Opening "Scotch Game: Scotch Gambit, Advance Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Nf6 5. e5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#32"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C60"]
+[Opening "Ruy Lopez: Fianchetto Defense, Kevitz Gambit"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 g6 4. c3 f5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#33"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C49"]
+[Opening "Four Knights Game: Spanish Variation, Alatortsev Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. O-O O-O 6. d3 Qe7 7. Ne2 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#34"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C21"]
+[Opening "Danish Gambit Accepted: Schlechter Defense"]
+
+1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#35"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Salvio Gambit, Silberschmidt Defense"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. Ne5 Qh4+ 6. Kf1 Nh6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#36"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C21"]
+[Opening "Center Game: Lanc-Arnold Gambit, Schippler Gambit"]
+
+1. e4 e5 2. d4 exd4 3. Nf3 Bc5 4. c3 dxc3 5. Bc4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#37"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Ghulam-Kassim Gambit"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. d4 gxf3 6. Qxf3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#38"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C79"]
+[Opening "Ruy Lopez: Steinitz Defense Deferred, Boleslavsky Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. Bxc6+ bxc6 7. d4 Nxe4 8. Re1 f5 9. dxe5 d5 10. Nc3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#39"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C54"]
+[Opening "Italian Game: Classical Variation, Giuoco Pianissimo, with a4 a5"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. a4 a5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/c.tsv#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "C53"]
+[Opening "Italian Game: Classical Variation, Tarrasch Variation"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Qe7 5. d4 Bb6 6. O-O d6 7. a4 a6 8. h3 Nf6 9. Re1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#1"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D24"]
+[Opening "Queen's Gambit Accepted: Bogoljubow Defense"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#2"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D60"]
+[Opening "Queen's Gambit Declined: Orthodox Defense, Botvinnik Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Bd3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#3"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D45"]
+[Opening "Semi-Slav Defense: Stoltz Variation, Shabalov Attack"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 Bd6 7. g4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D34"]
+[Opening "Tarrasch Defense: Prague Variation, Main Line"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. g3 Nf6 7. Bg2 Be7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#5"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D86"]
+[Opening "Grünfeld Defense: Exchange Variation, Simagin's Improved Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 O-O 8. Ne2 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#6"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D45"]
+[Opening "Semi-Slav Defense: Stoltz Variation, Center Variation, Mikhalchishin Line"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 Bd6 7. e4 dxe4 8. Nxe4 Nxe4 9. Qxe4 e5 10. dxe5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#7"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D33"]
+[Opening "Tarrasch Defense: Swedish Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. g3 c4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#8"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D31"]
+[Opening "Semi-Slav Defense: Noteboom Variation, Abrahams Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. a4 Bb4 6. e3 Bxc3+ 7. bxc3 b5 8. axb5 cxb5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#9"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D17"]
+[Opening "Slav Defense: Czech Variation, Carlsbad Variation, Morozevich Variation"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 Nbd7 7. Nxc4 Qc7 8. g3 e5 9. dxe5 Nxe5 10. Bf4 Nfd7 11. Bg2 g5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#10"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D07"]
+[Opening "Queen's Gambit Declined: Chigorin Defense"]
+
+1. d4 d5 2. c4 Nc6 3. Nc3 e6 4. Nf3 Nf6 5. a3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#11"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D40"]
+[Opening "Queen's Gambit Declined: Semi-Tarrasch Defense, Levenfish Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. e3 Nc6 6. Bd3 Bd6 7. O-O O-O 8. Qe2 Qe7 9. dxc5 Bxc5 10. e4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#12"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D37"]
+[Opening "Queen's Gambit Declined: Three Knights, Vienna Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 dxc4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#13"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D03"]
+[Opening "Queen's Pawn Game: Torre Attack"]
+
+1. d4 d5 2. Nf3 Nf6 3. Bg5 e6 4. e3 c5 5. c3 Nbd7 6. Nbd2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#14"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D61"]
+[Opening "Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 c5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#15"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D00"]
+[Opening "Blackmar-Diemer Gambit Declined: Gedult Defense"]
+
+1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 a6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#16"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D79"]
+[Opening "Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation"]
+
+1. d4 Nf6 2. c4 g6 3. g3 d5 4. Bg2 Bg7 5. Nf3 O-O 6. O-O c6 7. cxd5 cxd5 8. Ne5 Bf5 9. Nc3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#17"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D05"]
+[Opening "Queen's Pawn Game: Colle System"]
+
+1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. b3 c5 5. Bb2 Nc6 6. Nbd2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#18"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D08"]
+[Opening "Queen's Gambit Declined: Albin Countergambit, Tartakower Defense"]
+
+1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 c5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#19"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D48"]
+[Opening "Semi-Slav Defense: Meran Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 Nf6 5. Nf3 a6 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 c5 9. O-O Bb7 10. Qe2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#20"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D09"]
+[Opening "Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation, Bf5 Line"]
+
+1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Bf5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#21"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D64"]
+[Opening "Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack"]
+
+1. Nf3 d5 2. d4 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2 Ne4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#22"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D52"]
+[Opening "Queen's Gambit Declined: Cambridge Springs Defense, Argentine Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3 c6 6. Nf3 Qa5 7. Nd2 Bb4 8. Qc2 O-O 9. Bh4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#23"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D34"]
+[Opening "Tarrasch Defense: Classical Variation, Petursson Variation"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. g3 Nf6 7. Bg2 Be7 8. O-O O-O 9. Bg5 cxd4 10. Nxd4 Re8 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#24"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D46"]
+[Opening "Semi-Slav Defense: Chigorin Defense"]
+
+1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 b6 7. b3 Bb7 8. Bd3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#25"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D00"]
+[Opening "Blackmar-Diemer Gambit: von Popiel Gambit, Zilbermints Variation"]
+
+1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. Bg5 Bf5 5. Bxf6 exf6 6. g4 Bg6 7. Qe2 Bb4 8. Qb5+ *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#26"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D32"]
+[Opening "Tarrasch Defense: Symmetrical Variation"]
+
+1. c4 c5 2. Nf3 Nc6 3. Nc3 Nf6 4. e3 e6 5. d4 d5 6. cxd5 exd5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#27"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D32"]
+[Opening "Tarrasch Defense: Schara Gambit"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 cxd4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#28"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D36"]
+[Opening "Queen's Gambit Declined: Exchange Variation, Reshevsky Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7 7. Bd3 Nbd7 8. Nge2 O-O 9. O-O h6 10. Bh4 Re8 11. Qc2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#29"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D41"]
+[Opening "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#30"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D22"]
+[Opening "Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 a6 4. e3 Bg4 5. Bxc4 e6 6. d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#31"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D44"]
+[Opening "Semi-Slav Defense: Botvinnik Variation, Ekstrom Variation"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. exf6 gxh4 10. Ne5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#32"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D97"]
+[Opening "Grünfeld Defense: Russian Variation, Byrne Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Qb3 dxc4 6. Qxc4 O-O 7. e4 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#33"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D00"]
+[Opening "Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Studier Attack"]
+
+1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 exf3 5. Nxf3 g6 6. Bc4 Bg7 7. O-O O-O 8. Qe1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#34"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D56"]
+[Opening "Queen's Gambit Declined"]
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nc6 5. Bg5 Be7 6. e3 O-O 7. Rc1 h6 8. Bh4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#35"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D05"]
+[Opening "Queen's Pawn Game: Colle System, Traditional Colle"]
+
+1. d4 Nf6 2. Nf3 e6 3. e3 c5 4. Bd3 d5 5. c3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#36"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D52"]
+[Opening "Queen's Gambit Declined: Cambridge Springs Defense, Bogoljubow Variation"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5 7. Nd2 Bb4 8. Qc2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#37"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D85"]
+[Opening "Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Kramnik's Line"]
+
+1. d4 Nf6 2. Nf3 g6 3. c4 Bg7 4. Nc3 d5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 c5 8. h3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#38"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D42"]
+[Opening "Queen's Gambit Declined: Semi-Tarrasch Defense, Main Line"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e3 Nc6 7. Bd3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#39"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D60"]
+[Opening "Queen's Gambit Declined: Orthodox Defense, Rauzer Variation"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Qb3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/d.tsv#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "D25"]
+[Opening "Queen's Gambit Accepted: Janowski-Larsen Variation"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 Bg4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#1"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E43"]
+[Opening "Nimzo-Indian Defense: St. Petersburg Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 c5 6. Nf3 b6 7. O-O Bb7 8. Na4 Qe7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#2"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E12"]
+[Opening "Queen's Indian Defense: Kasparov-Petrosian Variation, Marco Defense"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 Be7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#3"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E36"]
+[Opening "Nimzo-Indian Defense: Classical Variation, Noa Variation, Main Line"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E62"]
+[Opening "King's Indian Defense: Fianchetto Variation, Lesser Simagin (Spassky)"]
+
+1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nc3 d6 6. Nf3 Nc6 7. O-O Bf5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#5"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E14"]
+[Opening "Queen's Indian Defense: Averbakh Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 c5 6. O-O Be7 7. b3 O-O 8. Bb2 cxd4 9. Nxd4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#6"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E64"]
+[Opening "King's Indian Defense: Fianchetto Variation, Yugoslav System"]
+
+1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 d6 5. Bg2 O-O 6. O-O c5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#7"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E02"]
+[Opening "Catalan Opening: Open Defense"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#8"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E29"]
+[Opening "Nimzo-Indian Defense: Sämisch Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. a3 Bxc3+ 7. bxc3 O-O *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#9"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E73"]
+[Opening "King's Indian Defense: Normal Variation, Standard Development"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#10"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E15"]
+[Opening "Queen's Indian Defense: Fianchetto Variation, Nimzowitsch Variation, Nimzowitsch Attack"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. Qa4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#11"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E74"]
+[Opening "King's Indian Defense: Averbakh Variation, Benoni Defense, Advance Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5 7. d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#12"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E12"]
+[Opening "Queen's Indian Defense: Kasparov-Petrosian Variation, Hedgehog Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 g6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#13"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E98"]
+[Opening "King's Indian Defense: Orthodox Variation, Classical System, Kozul Gambit"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Be3 f5 11. f3 f4 12. Bf2 g5 13. Rc1 Ng6 14. c5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#14"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E37"]
+[Opening "Nimzo-Indian Defense: Classical Variation, Modern Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4 7. Qc2 c5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#15"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E95"]
+[Opening "King's Indian Defense: Orthodox Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nbd7 8. Re1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#16"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E16"]
+[Opening "Queen's Indian Defense: Riumin Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Bd2 Be7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#17"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E14"]
+[Opening "Queen's Indian Defense, with e3"]
+
+1. d4 Nf6 2. Nf3 d5 3. c4 e6 4. e3 b6 5. b3 Bb7 6. Bd3 Nbd7 7. O-O Bd6 8. Bb2 O-O 9. Nbd2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#18"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E51"]
+[Opening "Nimzo-Indian Defense: Normal Variation, Ragozin Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Nf3 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#19"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E14"]
+[Opening "Queen's Indian Defense: Spassky System"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#20"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E81"]
+[Opening "King's Indian Defense: Sämisch Variation, Bobotsov-Korchnoi-Petrosian Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Nge2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#21"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E80"]
+[Opening "King's Indian Defense: Sämisch Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#22"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E01"]
+[Opening "Catalan Opening: Tarrasch Defense"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 c5 5. Nf3 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#23"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E94"]
+[Opening "King's Indian Defense: Orthodox Variation, Donner Defense"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O c6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#24"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E42"]
+[Opening "Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Main Line"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Ne2 cxd4 6. exd4 O-O 7. a3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#25"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E73"]
+[Opening "King's Indian Defense: Averbakh Variation, Flexible Defense"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 h6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#26"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E06"]
+[Opening "Catalan Opening: Closed"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#27"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E46"]
+[Opening "Nimzo-Indian Defense: Simagin Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Ne2 d5 6. a3 Bd6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#28"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E38"]
+[Opening "Nimzo-Indian Defense: Classical Variation, Berlin Variation, Steiner Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 Bxc3+ *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#29"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E23"]
+[Opening "Nimzo-Indian Defense: Spielmann Variation, Carlsbad Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3 c5 5. dxc5 Nc6 6. Nf3 Ne4 7. Bd2 Nxd2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#30"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E10"]
+[Opening "Blumenfeld Countergambit Accepted"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 b5 5. dxe6 fxe6 6. cxb5 d5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#31"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E23"]
+[Opening "Nimzo-Indian Defense: Spielmann Variation, Romanovsky Gambit"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3 c5 5. dxc5 Nc6 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#32"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E87"]
+[Opening "King's Indian Defense: Sämisch Variation, Orthodox Variation, Bronstein Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 Nh5 8. Qd2 Qh4+ 9. g3 Nxg3 10. Qf2 Nxf1 11. Qxh4 Nxe3 12. Ke2 Nxc4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#33"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E11"]
+[Opening "Bogo-Indian Defense: Retreat Variation"]
+
+1. d4 Nf6 2. c4 e6 3. g3 Bb4+ 4. Bd2 Be7 5. Bg2 d5 6. Nf3 O-O 7. Qc2 c6 8. O-O *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#34"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E11"]
+[Opening "Bogo-Indian Defense: Retreat Variation"]
+
+1. d4 Nf6 2. c4 e6 3. g3 Bb4+ 4. Bd2 Be7 5. Bg2 d5 6. Nf3 Nbd7 7. O-O O-O 8. Qc2 c6 9. Rc1 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#35"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E72"]
+[Opening "King's Indian Defense: Pomar System"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. g3 O-O 6. Bg2 e5 7. Nge2 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#36"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E11"]
+[Opening "Bogo-Indian Defense: Nimzowitsch Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 Qe7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#37"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E81"]
+[Opening "King's Indian Defense: Steiner Attack"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#38"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E13"]
+[Opening "Queen's Indian Defense: Kasparov Variation"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb4 5. Bg5 h6 6. Bh4 Bb7 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#39"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E14"]
+[Opening "Queen's Indian Defense, with e3"]
+
+1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O c5 6. c4 *
+
+[Event "Opening reference line"]
+[Site "chess-openings/e.tsv#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ECO "E70"]
+[Opening "King's Indian Defense: Kramer Variation"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nge2 *
