@@ -1,7 +1,19 @@
 """
 Abigail Ackor
-BINF6251 Final Project Part 3: Implementation
+BINF6251 Final Project Part 4: Final Implementation
+
+Gotoh affine-gap alignment of chess openings + k-nearest-neighbor
+classification of each opening's ECO volume (A-E).
+
+Usage:
+    python Implementation.py                              # tiny built-in example
+    python Implementation.py Data/sample_openings.pgn     # real opening data
+    python Implementation.py Data/all_openings.pgn --per-volume 60 --k 5
+    python Implementation.py Data/sample_openings.pgn --game my_game.pgn   # your own game
 """
+
+import argparse
+import random
 
 neg_inf = float("-inf")
 
@@ -12,10 +24,9 @@ gap_open = 2
 gap_extend = 0.5
 
 # Number of neighbors that vote in k-NN classification.
-# CONCEPT.md planned k=5, but the prototype database has only 2 games per
-# opening, so in leave-one-out each game has just 1 same-opening neighbor.
-# k=1 is used for the prototype; see IMPLEMENTATION.md.
-k = 1
+# k=5 (from CONCEPT.md) is used for the real data. The tiny built-in example
+# has only 2 openings per family, so it uses k=1 (see Implementation.MD).
+k = 5
 
 # Tiny chess opening database for testing purposes.
 # Each entry is a tuple of (moves, opening_name).
@@ -117,32 +128,152 @@ def classify(test_moves, references, k=k):
 
     # Neighbors are already in rank order, so the first one with a tied
     # opening decides the vote tie (or is simply the winner if there's no tie)
-    for score, prefix, position, opening_name in neighbors:
-        if opening_name in tied_openings:
-            return opening_name, score
+    winner = next(entry for entry in neighbors if entry[3] in tied_openings)
+    score, prefix, position, opening_name = winner
+    return opening_name, score
 
 
-def leave_one_out(references, k=k):
+def classify_by_prefix(test_moves, references):
+    """Baseline: predict the opening of the reference that shares the most
+    opening moves before the first difference (ties go to the earlier one).
+    Shows how much accuracy comes from the first moves alone."""
+    best_prefix, best_opening = -1, None
+    for ref_moves, opening_name in references:
+        prefix = common_prefix_length(test_moves, ref_moves)
+        if prefix > best_prefix:
+            best_prefix, best_opening = prefix, opening_name
+    return best_opening
+
+
+def leave_one_out(references, k=k, method="gotoh", verbose=True):
     """Classify each opening using all the other openings as references.
-    Prints each prediction and returns the accuracy."""
-    print(f"=== Leave-one-out classification (k={k}) ===")
+    method is "gotoh" (alignment + k-NN) or "prefix" (baseline).
+    Prints each prediction if verbose and returns the accuracy."""
+    if verbose:
+        print(f"=== Leave-one-out classification (k={k}) ===")
     correct = 0
 
     for idx, (moves, true_opening) in enumerate(references):
         others = references[:idx] + references[idx + 1:]
-        predicted, score = classify(moves, others, k)
+        if method == "prefix":
+            predicted, score = classify_by_prefix(moves, others), "-"
+        else:
+            predicted, score = classify(moves, others, k)
 
-        result = "correct" if predicted == true_opening else "WRONG"
-        print(f"{' '.join(moves):<20} true: {true_opening:<15} "
-              f"predicted: {predicted:<15} score: {score:<5} {result}")
+        if verbose:
+            result = "correct" if predicted == true_opening else "WRONG"
+            print(f"{' '.join(moves):<20} true: {true_opening:<15} "
+                  f"predicted: {predicted:<15} score: {score:<5} {result}")
 
         if predicted == true_opening:
             correct += 1
 
     accuracy = correct / len(references)
-    print(f"\nAccuracy: {correct}/{len(references)} = {accuracy:.2f}")
+    if verbose:
+        print(f"\nAccuracy: {correct}/{len(references)} = {accuracy:.2f}")
     return accuracy
 
 
+# ---------------- Real data ----------------
+
+def load_pgn(path, plies=12, min_plies=8):
+    """Read games from a PGN file into the same (moves, label) format as
+    `references`. The label is the ECO volume (first letter of the ECO code,
+    A-E). Keeps the first `plies` half-moves of each game and skips games
+    with no valid ECO code or fewer than min_plies half-moves."""
+    import chess.pgn   # only needed for real data: pip install chess
+
+    games = []
+    with open(path, encoding="utf-8") as handle:
+        while True:
+            game = chess.pgn.read_game(handle)
+            if game is None:
+                break
+            eco = game.headers.get("ECO", "")
+            if len(eco) != 3 or eco[0] not in "ABCDE" or not eco[1:].isdigit():
+                continue
+            board = game.board()
+            moves = []
+            for move in game.mainline_moves():
+                if len(moves) == plies:
+                    break
+                moves.append(board.san(move).rstrip("+#"))   # drop check marks
+                board.push(move)
+            if len(moves) >= min_plies:
+                games.append((moves, eco[0]))
+    return games
+
+
+def sample_per_volume(games, per_volume, seed=42):
+    """Take the same number of games from each ECO volume so no family
+    dominates the vote. Fixed seed so results are the same every run."""
+    rng = random.Random(seed)
+    sample = []
+    for volume in "ABCDE":
+        group = [g for g in games if g[1] == volume]
+        sample.extend(rng.sample(group, min(per_volume, len(group))))
+    return sample
+
+
+def per_volume_accuracy(games, k=k):
+    """Leave-one-out accuracy within each ECO volume (recall)."""
+    results = {}
+    for idx, (moves, true_volume) in enumerate(games):
+        others = games[:idx] + games[idx + 1:]
+        predicted, _ = classify(moves, others, k)
+        hits, total = results.get(true_volume, (0, 0))
+        results[true_volume] = (hits + (predicted == true_volume), total + 1)
+    return {v: hits / total for v, (hits, total) in sorted(results.items())}
+
+
+def classify_my_games(game_path, reference_path, k=k, plies=12):
+    """Classify each game in game_path (for example, a game downloaded from
+    chess.com) using every opening in reference_path as a reference, and
+    compare the prediction with the game's own ECO code."""
+    refs = load_pgn(reference_path, plies)
+    my_games = load_pgn(game_path, plies, min_plies=1)
+    if not my_games:
+        print(f"No games with an ECO code found in {game_path}")
+        return
+    for moves, true_volume in my_games:
+        predicted, score = classify(moves, refs, k)
+        result = "correct" if predicted == true_volume else "different"
+        print(f"Moves:      {' '.join(moves)}")
+        print(f"ECO volume: {true_volume} (from the game file)")
+        print(f"Predicted:  {predicted} (best score {score}, {k} nearest of "
+              f"{len(refs)} reference openings) -> {result}\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Classify chess openings by ECO volume.")
+    parser.add_argument("pgn", nargs="?", help="PGN file; leave out to run the tiny built-in example")
+    parser.add_argument("--k", type=int, default=k, help="neighbors that vote (default 5)")
+    parser.add_argument("--plies", type=int, default=12, help="half-moves kept per game (default 12)")
+    parser.add_argument("--per-volume", type=int, default=40, help="games per ECO volume (default 40)")
+    parser.add_argument("--game", help="PGN of your own game(s) to classify against the PGN references")
+    args = parser.parse_args()
+
+    if args.pgn is None:
+        leave_one_out(references, k=1)
+        return
+
+    if args.game:
+        classify_my_games(args.game, args.pgn, args.k, args.plies)
+        return
+
+    games = sample_per_volume(load_pgn(args.pgn, args.plies), args.per_volume)
+    counts = {v: sum(g[1] == v for g in games) for v in "ABCDE"}
+    print(f"Loaded {len(games)} openings from {args.pgn} {counts}")
+    print(f"Leave-one-out, k = {args.k}, first {args.plies} plies, chance = 0.20\n")
+
+    gotoh_acc = leave_one_out(games, k=args.k, verbose=False)
+    prefix_acc = leave_one_out(games, method="prefix", verbose=False)
+    print(f"Gotoh alignment + {args.k}-NN accuracy: {gotoh_acc:.3f}")
+    print(f"Prefix baseline accuracy:          {prefix_acc:.3f}\n")
+    print("Gotoh accuracy by ECO volume:")
+    for volume, acc in per_volume_accuracy(games, args.k).items():
+        print(f"  {volume}: {acc:.2f}")
+
+
 if __name__ == "__main__":
-    leave_one_out(references)
+    main()
