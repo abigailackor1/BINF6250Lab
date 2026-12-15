@@ -121,3 +121,19 @@ References
 Gotoh, O. (1982). An improved algorithm for matching biological sequences. Journal of Molecular Biology, 162(3), 705–708.
 Lichess opening table: https://github.com/lichess-org/chess-openings
 python-chess: https://python-chess.readthedocs.io
+
+Generative AI disclosure:
+
+The draft below reflects how Claude was used in the conversations behind this project
+
+Claude (Anthropic), model Claude Opus 5.5, accessed through claude.ai, October–December 2026.
+
+How it was used in this project: 
+
+- Proposal and concept (Parts 1–2): brainstorming project ideas; expanding the proposal and CONCEPT.md, including suggesting Gotoh's alignment and nearest-neighbor classification to replace algorithms covered in class; troubleshooting efforts within the pseudocode, complexity analysis, test plan and pitfall log.
+
+- Prototype (Part 3): guidance on pseudocode and on Python errors (indentation, unused parameters, a Pylance type warning). Claude wrote the k-NN tie-breaking, the leave-one-out function and the separate test file in response to peer review comments.
+
+- Final version (Part 4): Advising and help drafting encompasing test cases for test.py, built the data files from the Lichess opening table, assisted in debugging the final data set use of the algorithm
+
+
