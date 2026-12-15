@@ -33,13 +33,20 @@ MD Files/	proposal, concept, prototype notes, final reflection
 Installation:
 
 You need Python 3.9 or newer (tested with 3.13).
+
 """
 bash
+
 git clone https://github.com/abigailackor1/BINF6250Lab.git
+
 cd BINF6250Lab
+
 python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+
+source .venv/bin/activate    # Windows: .venv\Scripts\activate
+
 pip install -r requirements.txt
+
 """
 
 This installs chess (python-chess, for reading PGN files) and pytest.
@@ -48,9 +55,12 @@ This installs chess (python-chess, for reading PGN files) and pytest.
 Quick Start: 
 
 From the repository's top folder:
+
 """
 bash
+
 python Implementation.py Data/sample_openings.pgn
+
 """
 
 Input: Data/sample_openings.pgn, 200 opening lines labeled with their ECO codes.
@@ -61,10 +71,13 @@ Expected output:
 
 """
 Loaded 200 openings from Data/sample_openings.pgn {'A': 40, 'B': 40, 'C': 40, 'D': 40, 'E': 40}
+
 Leave-one-out, k = 5, first 12 plies, chance = 0.20
 
 Gotoh alignment + 5-NN accuracy: 0.925
+
 Prefix baseline accuracy:          0.935
+
 
 Gotoh accuracy by ECO volume:
   A: 0.78
@@ -72,6 +85,7 @@ Gotoh accuracy by ECO volume:
   C: 0.97
   D: 0.90
   E: 0.97
+
 """
 
 The results are the same every run (the sampling uses a fixed seed).
